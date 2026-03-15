@@ -1,0 +1,9 @@
+# Datos de tickets (contienen info de empresa)
+ralphs/
+
+# Tokens y credenciales
+.env
+*.key
+
+# OS files
+.DS_Store
